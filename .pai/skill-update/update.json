@@ -1,0 +1,12 @@
+{
+  "generate-mini-app": {
+    "lastCheck": 1794918777968,
+    "checkedAt": "2026-11-17T14:19:58.719Z",
+    "status": "skipped",
+    "reason": "skipped",
+    "skill_builtin_version": "1.0.2",
+    "skill_local_version": "1.0.2",
+    "updatedAt": "2026-07-16T04:34:47.536Z",
+    "nextCheckAt": "2026-11-17T15:32:57.968Z"
+  }
+}

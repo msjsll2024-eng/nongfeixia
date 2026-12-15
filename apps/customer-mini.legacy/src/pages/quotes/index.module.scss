@@ -1,0 +1,85 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  padding: 24rpx;
+  background: $color-bg-page;
+}
+
+.title {
+  display: block;
+  font-size: $font-size-xl;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+.desc {
+  display: block;
+  margin-top: 12rpx;
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.card {
+  margin-top: 20rpx;
+  padding: 28rpx;
+  border-radius: 28rpx;
+  background: $color-bg-card;
+  box-shadow: $shadow-card;
+}
+
+.row,
+.tags {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  flex-wrap: wrap;
+}
+
+.name {
+  flex: 1;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+}
+
+.tag,
+.subTag {
+  padding: 6rpx 14rpx;
+  border-radius: $radius-round;
+  font-size: $font-size-xs;
+}
+
+.tag {
+  background: $color-tag-platform;
+  color: $color-primary-dark;
+}
+
+.subTag {
+  background: $color-bg-hover;
+  color: $color-text-secondary;
+}
+
+.price {
+  display: block;
+  margin-top: 16rpx;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-bold;
+  color: $color-warning;
+}
+
+.meta {
+  display: block;
+  margin: 12rpx 0 16rpx;
+  font-size: $font-size-xs;
+  color: $color-text-secondary;
+}
+
+.button {
+  @include button-reset;
+  width: 100%;
+  height: $button-height-md;
+  margin-top: 24rpx;
+  border-radius: $radius-button;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  color: $color-text-white;
+}

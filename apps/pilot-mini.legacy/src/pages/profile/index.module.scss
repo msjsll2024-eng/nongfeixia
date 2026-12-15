@@ -1,0 +1,245 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  padding: 0 0 40rpx;
+  background: #f3f4f6;
+}
+
+.hero {
+  padding: 60rpx 28rpx 28rpx;
+  background: linear-gradient(135deg, #19b56b 0%, #22c07a 100%);
+  color: #ffffff;
+}
+
+.heroTop {
+  display: flex;
+  align-items: center;
+  gap: 18rpx;
+}
+
+.avatar {
+  width: 108rpx;
+  height: 108rpx;
+  border-radius: 28rpx;
+  background: linear-gradient(135deg, #fbe1c2 0%, #f2a66c 100%);
+  border: 4rpx solid rgba(255, 255, 255, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.avatarText {
+  font-size: 46rpx;
+  color: #ffffff;
+  font-weight: $font-weight-bold;
+}
+
+.heroInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.nameRow {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+}
+
+.name {
+  font-size: 38rpx;
+  line-height: 1.2;
+  font-weight: $font-weight-bold;
+  color: #ffffff;
+}
+
+.bindBadge {
+  height: 38rpx;
+  padding: 0 14rpx;
+  border-radius: 999rpx;
+  background: rgba(255, 255, 255, 0.18);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bindBadgeText {
+  font-size: 20rpx;
+  line-height: 1;
+  color: #ffffff;
+  font-weight: $font-weight-semibold;
+}
+
+.subText {
+  display: block;
+  margin-top: 10rpx;
+  font-size: 22rpx;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.statsCard {
+  margin-top: 28rpx;
+  padding: 24rpx 0;
+  border-radius: 28rpx;
+  background: rgba(255, 255, 255, 0.16);
+  display: flex;
+  align-items: center;
+  backdrop-filter: blur(10rpx);
+}
+
+.statItem {
+  flex: 1;
+  text-align: center;
+  min-width: 0;
+}
+
+.statDivider {
+  width: 2rpx;
+  align-self: stretch;
+  margin: 8rpx 0;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.statValue {
+  display: block;
+  font-size: 40rpx;
+  line-height: 1.2;
+  font-weight: $font-weight-bold;
+  color: #ffffff;
+}
+
+.statLabel {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.tabBar {
+  margin: 0 28rpx;
+  height: 92rpx;
+  background: #ffffff;
+  border-radius: 24rpx 24rpx 0 0;
+  display: flex;
+  align-items: flex-end;
+  position: relative;
+  box-shadow: 0 8rpx 20rpx rgba(15, 23, 42, 0.05);
+}
+
+.tabItem {
+  flex: 1;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.tabItemActive::after {
+  content: '';
+  position: absolute;
+  left: 24rpx;
+  right: 24rpx;
+  bottom: 0;
+  height: 6rpx;
+  border-radius: 999rpx;
+  background: #19b56b;
+}
+
+.tabText {
+  font-size: 24rpx;
+  font-weight: $font-weight-semibold;
+  color: #9ca3af;
+}
+
+.tabTextActive {
+  color: #19b56b;
+}
+
+.contentWrap {
+  padding: 0 28rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.card {
+  margin-top: 20rpx;
+  padding: 6rpx 24rpx;
+  background: #ffffff;
+  border-radius: 28rpx;
+  box-shadow: 0 8rpx 20rpx rgba(15, 23, 42, 0.04);
+}
+
+.row {
+  min-height: 102rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16rpx;
+}
+
+.rowBorder {
+  border-top: 2rpx solid #eef2f7;
+}
+
+.rowLabel {
+  flex-shrink: 0;
+  font-size: 24rpx;
+  color: #9ca3af;
+  font-weight: $font-weight-semibold;
+}
+
+.rowLabelStrong {
+  font-size: 26rpx;
+  color: #111827;
+  font-weight: $font-weight-bold;
+}
+
+.rowValue {
+  flex: 1;
+  text-align: right;
+  font-size: 26rpx;
+  font-weight: $font-weight-semibold;
+  color: #111827;
+}
+
+.rowRight {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+}
+
+.rowStatus {
+  font-size: 22rpx;
+  color: #6b7280;
+  font-weight: $font-weight-semibold;
+}
+
+.rowArrow {
+  font-size: 40rpx;
+  line-height: 1;
+  color: #9ca3af;
+}
+
+.placeholder {
+  padding: 60rpx 24rpx;
+  text-align: center;
+}
+
+.placeholderTitle {
+  display: block;
+  font-size: 28rpx;
+  font-weight: $font-weight-bold;
+  color: #111827;
+}
+
+.placeholderDesc {
+  display: block;
+  margin-top: 12rpx;
+  font-size: 22rpx;
+  line-height: 1.6;
+  color: #6b7280;
+}

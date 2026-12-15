@@ -1,0 +1,644 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  background: #f4f7fb;
+  position: relative;
+  overflow: hidden;
+}
+
+.topBar {
+  position: relative;
+  z-index: 3;
+  padding: 72rpx 32rpx 20rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(180deg, rgba(244, 247, 251, 1) 0%, rgba(244, 247, 251, 0.4) 70%, rgba(244, 247, 251, 0) 100%);
+}
+
+.brand {
+  font-size: 48rpx;
+  font-weight: 800;
+  color: #0f2a44;
+  letter-spacing: -1rpx;
+}
+
+.topActions {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+}
+
+.iconBtn {
+  width: 68rpx;
+  height: 68rpx;
+  border-radius: 999rpx;
+  background: rgba(255, 255, 255, 0.88);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8rpx 20rpx rgba(15, 42, 68, 0.08);
+  backdrop-filter: blur(8px);
+}
+
+.searchIcon {
+  position: relative;
+  width: 36rpx;
+  height: 36rpx;
+}
+
+.searchRing {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 26rpx;
+  height: 26rpx;
+  border-radius: 999rpx;
+  border: 3.5rpx solid #0f2a44;
+}
+
+.searchHandle {
+  position: absolute;
+  right: 3rpx;
+  bottom: 3rpx;
+  width: 14rpx;
+  height: 3.5rpx;
+  border-radius: 4rpx;
+  background: #0f2a44;
+  transform: rotate(45deg);
+  transform-origin: right center;
+}
+
+.msgIcon {
+  position: relative;
+  width: 36rpx;
+  height: 30rpx;
+}
+
+.msgBubble {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 36rpx;
+  height: 26rpx;
+  border-radius: 8rpx;
+  border: 3rpx solid #0f2a44;
+}
+
+.msgTail {
+  position: absolute;
+  left: 4rpx;
+  bottom: 0;
+  width: 0;
+  height: 0;
+  border-left: 6rpx solid transparent;
+  border-top: 7rpx solid #0f2a44;
+}
+
+.msgDot {
+  position: absolute;
+  top: -4rpx;
+  right: -3rpx;
+  width: 14rpx;
+  height: 14rpx;
+  border-radius: 999rpx;
+  background: #ef4444;
+  border: 2rpx solid #ffffff;
+}
+
+.swiperWrap {
+  position: relative;
+  margin: 8rpx 28rpx 0;
+}
+
+.swiper {
+  width: 100%;
+  height: 440rpx;
+  border-radius: 36rpx;
+  overflow: hidden;
+  box-shadow: 0 22rpx 44rpx rgba(15, 42, 68, 0.12);
+}
+
+.swiperItem {
+  width: 100%;
+  height: 100%;
+}
+
+.swiperCard {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 36rpx;
+  overflow: hidden;
+}
+
+.swiperImage {
+  width: 100%;
+  height: 100%;
+  display: block;
+  transform: scale(1.02);
+}
+
+.swiperOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(15, 42, 68, 0.12) 0%, rgba(15, 42, 68, 0.44) 52%, rgba(15, 42, 68, 0.76) 100%);
+}
+
+.swiperOverlayLight {
+  background: linear-gradient(180deg, rgba(15, 42, 68, 0.08) 0%, rgba(255, 255, 255, 0.18) 40%, rgba(15, 42, 68, 0.34) 76%, rgba(15, 42, 68, 0.68) 100%);
+}
+
+.swiperText {
+  position: absolute;
+  left: 36rpx;
+  right: 120rpx;
+  bottom: 48rpx;
+}
+
+.swiperTitle {
+  display: block;
+  color: #ffffff;
+  font-size: 54rpx;
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -0.5rpx;
+  text-shadow: 0 6rpx 24rpx rgba(0, 0, 0, 0.28);
+}
+
+.swiperSubtitle {
+  display: block;
+  margin-top: 16rpx;
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 27rpx;
+  line-height: 1.55;
+  letter-spacing: 0.3rpx;
+}
+
+.body {
+  position: relative;
+  z-index: 2;
+  margin-top: -28rpx;
+  padding: 0 28rpx 120rpx;
+}
+
+.mainBtnRow {
+  display: flex;
+  gap: 18rpx;
+  background: #ffffff;
+  border-radius: 36rpx 36rpx 0 0;
+  padding: 28rpx 24rpx 8rpx;
+  margin: 0 -28rpx;
+  box-shadow: 0 -10rpx 24rpx rgba(15, 42, 68, 0.04);
+  position: relative;
+}
+
+.mainBtn {
+  flex: 1;
+  min-width: 0;
+  height: 156rpx;
+  border-radius: 28rpx;
+  padding: 0 26rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 18rpx 36rpx rgba(15, 42, 68, 0.08);
+}
+
+.mainBtnBlue {
+  background: linear-gradient(135deg, #3686ff 0%, #1a5ff0 100%);
+}
+
+.mainBtnGreen {
+  background: linear-gradient(135deg, #29c97d 0%, #19b56b 100%);
+}
+
+.mainBtnLabel {
+  flex: 1;
+  min-width: 0;
+}
+
+.mainBtnText {
+  color: #ffffff;
+  font-size: 30rpx;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.5rpx;
+}
+
+.mainBtnIcon {
+  width: 76rpx;
+  height: 76rpx;
+  border-radius: 22rpx;
+  background: rgba(255, 255, 255, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-left: 12rpx;
+  backdrop-filter: blur(2px);
+}
+
+.docIcon {
+  position: relative;
+  width: 38rpx;
+  height: 46rpx;
+  border-radius: 6rpx;
+  border: 3rpx solid #ffffff;
+  background: rgba(255, 255, 255, 0.12);
+  padding: 9rpx 7rpx;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.docIcon::before {
+  content: '';
+  position: absolute;
+  top: -3rpx;
+  right: 9rpx;
+  width: 0;
+  height: 0;
+  border-left: 11rpx solid transparent;
+  border-top: 11rpx solid #ffffff;
+}
+
+.docLine {
+  height: 3rpx;
+  border-radius: 3rpx;
+  background: #ffffff;
+}
+
+.docLine:nth-child(1) {
+  width: 100%;
+}
+
+.docLine:nth-child(2) {
+  width: 82%;
+}
+
+.docLine:nth-child(3) {
+  width: 68%;
+}
+
+.orderIcon {
+  position: relative;
+  width: 38rpx;
+  height: 42rpx;
+}
+
+.orderTop {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28rpx;
+  height: 12rpx;
+  border-radius: 14rpx 14rpx 4rpx 4rpx;
+  border: 3rpx solid #ffffff;
+  border-bottom: none;
+}
+
+.orderIcon::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 10rpx;
+  width: 38rpx;
+  height: 26rpx;
+  border-radius: 7rpx;
+  border: 3rpx solid #ffffff;
+  box-sizing: border-box;
+}
+
+.orderLine {
+  position: absolute;
+  left: 9rpx;
+  width: 20rpx;
+  height: 3rpx;
+  border-radius: 3rpx;
+  background: #ffffff;
+  z-index: 1;
+}
+
+.orderLine:nth-child(2) {
+  top: 20rpx;
+}
+
+.orderLine:nth-child(3) {
+  top: 28rpx;
+}
+
+.serviceRow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18rpx;
+  background: #ffffff;
+  padding: 8rpx 24rpx 28rpx;
+  margin: 0 -28rpx;
+}
+
+.serviceCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20rpx 8rpx;
+  border-radius: 24rpx;
+  background: linear-gradient(180deg, #f6fbff 0%, #ffffff 100%);
+  border: 2rpx solid rgba(54, 134, 255, 0.08);
+}
+
+.serviceIcon {
+  position: relative;
+  width: 92rpx;
+  height: 92rpx;
+  border-radius: 26rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.serviceIconleaf {
+  background: linear-gradient(135deg, rgba(41, 201, 125, 0.14) 0%, rgba(25, 181, 107, 0.08) 100%);
+}
+
+.serviceIconinspect {
+  background: linear-gradient(135deg, rgba(54, 134, 255, 0.12) 0%, rgba(26, 95, 240, 0.06) 100%);
+}
+
+.serviceIconspread {
+  background: linear-gradient(135deg, rgba(249, 115, 22, 0.12) 0%, rgba(234, 88, 12, 0.06) 100%);
+}
+
+.serviceIconhoist {
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.12) 0%, rgba(109, 40, 217, 0.06) 100%);
+}
+
+.serviceDot {
+  position: absolute;
+  width: 12rpx;
+  height: 12rpx;
+  border-radius: 999rpx;
+  background: #19b56b;
+  top: 26rpx;
+  left: 34rpx;
+}
+
+.serviceStem {
+  position: absolute;
+  width: 4rpx;
+  height: 26rpx;
+  background: #19b56b;
+  left: 38rpx;
+  top: 34rpx;
+  transform: rotate(-6deg);
+}
+
+.leafLeft,
+.leafRight {
+  position: absolute;
+  width: 30rpx;
+  height: 22rpx;
+  border-radius: 0 30rpx 0 30rpx;
+  background: linear-gradient(135deg, #4fd391 0%, #19b56b 100%);
+  top: 30rpx;
+}
+
+.leafLeft {
+  left: 18rpx;
+  transform: rotate(-40deg);
+}
+
+.leafRight {
+  right: 18rpx;
+  border-radius: 30rpx 0 30rpx 0;
+  transform: rotate(40deg);
+  background: linear-gradient(135deg, #7ee0ac 0%, #29c97d 100%);
+}
+
+.inspectArc {
+  position: absolute;
+  left: 50%;
+  top: 28rpx;
+  transform: translateX(-50%);
+  width: 46rpx;
+  height: 28rpx;
+  border-top-left-radius: 46rpx;
+  border-top-right-radius: 46rpx;
+  border: 4rpx solid #2563eb;
+  border-bottom: 0;
+}
+
+.inspectArc::after {
+  content: '';
+  position: absolute;
+  left: 40%;
+  bottom: -4rpx;
+  width: 6rpx;
+  height: 18rpx;
+  background: #2563eb;
+  transform: rotate(28deg);
+  transform-origin: top center;
+  border-radius: 4rpx;
+}
+
+.inspectDot {
+  position: absolute;
+  top: 48rpx;
+  right: 22rpx;
+  width: 10rpx;
+  height: 10rpx;
+  border-radius: 999rpx;
+  background: #2563eb;
+}
+
+.spreadBox {
+  position: absolute;
+  left: 50%;
+  top: 26rpx;
+  transform: translateX(-50%);
+  width: 40rpx;
+  height: 28rpx;
+  border-radius: 8rpx;
+  background: linear-gradient(135deg, #fb923c 0%, #ea580c 100%);
+}
+
+.spreadBox::after {
+  content: '';
+  position: absolute;
+  top: -6rpx;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 26rpx;
+  height: 8rpx;
+  border-radius: 4rpx;
+  background: rgba(234, 88, 12, 0.8);
+}
+
+.spreadSeed1,
+.spreadSeed2,
+.spreadSeed3 {
+  position: absolute;
+  width: 6rpx;
+  height: 6rpx;
+  border-radius: 999rpx;
+  background: #f59e0b;
+  bottom: 18rpx;
+}
+
+.spreadSeed1 {
+  left: 18rpx;
+}
+
+.spreadSeed2 {
+  left: 40rpx;
+  bottom: 24rpx;
+}
+
+.spreadSeed3 {
+  right: 20rpx;
+}
+
+.hoistHook {
+  position: absolute;
+  left: 50%;
+  top: 16rpx;
+  transform: translateX(-50%);
+  width: 24rpx;
+  height: 16rpx;
+  border: 4rpx solid #7c3aed;
+  border-radius: 0 0 24rpx 24rpx;
+  border-top: 0;
+}
+
+.hoistRope {
+  position: absolute;
+  left: 50%;
+  top: 30rpx;
+  transform: translateX(-50%);
+  width: 3rpx;
+  height: 16rpx;
+  background: #7c3aed;
+}
+
+.hoistBox {
+  position: absolute;
+  left: 50%;
+  top: 48rpx;
+  transform: translateX(-50%);
+  width: 34rpx;
+  height: 24rpx;
+  border-radius: 6rpx;
+  background: linear-gradient(135deg, #a78bfa 0%, #7c3aed 100%);
+}
+
+.serviceLabel {
+  margin-top: 16rpx;
+  font-size: 26rpx;
+  color: #0f2a44;
+  font-weight: 600;
+  letter-spacing: 0.5rpx;
+}
+
+.section {
+  margin-top: 36rpx;
+}
+
+.sectionHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24rpx;
+}
+
+.sectionTitle {
+  font-size: 36rpx;
+  font-weight: 800;
+  color: #0f2a44;
+  letter-spacing: -0.3rpx;
+}
+
+.demandScroll {
+  margin: 0 -28rpx;
+  padding: 0 28rpx 10rpx;
+  width: calc(100% + 56rpx);
+}
+
+.demandRow {
+  display: inline-flex;
+  gap: 20rpx;
+  padding-right: 20rpx;
+}
+
+.demandCard {
+  width: 420rpx;
+  background: #ffffff;
+  border-radius: 28rpx;
+  overflow: hidden;
+  box-shadow: 0 14rpx 30rpx rgba(15, 42, 68, 0.08);
+  border: 2rpx solid rgba(15, 42, 68, 0.04);
+}
+
+.demandImage {
+  width: 100%;
+  height: 260rpx;
+  background-size: cover;
+  background-position: center;
+  background-color: #eaf2ee;
+}
+
+.demandBody {
+  padding: 22rpx 22rpx 24rpx;
+}
+
+.demandTitle {
+  display: block;
+  font-size: 32rpx;
+  color: #0f2a44;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.demandMeta {
+  display: block;
+  margin-top: 10rpx;
+  font-size: 26rpx;
+  color: #6b7280;
+  letter-spacing: 0.4rpx;
+}
+
+.demandFoot {
+  margin-top: 22rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.demandStatus {
+  height: 44rpx;
+  padding: 0 18rpx;
+  border-radius: 999rpx;
+  background: rgba(25, 181, 107, 0.12);
+  color: #19b56b;
+  font-size: 23rpx;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  letter-spacing: 0.4rpx;
+}
+
+.demandPrice {
+  font-size: 36rpx;
+  color: #ef4444;
+  font-weight: 800;
+  letter-spacing: -0.4rpx;
+}
+
+.demandPriceSymbol {
+  font-size: 24rpx;
+  font-weight: 700;
+  margin-right: 2rpx;
+}

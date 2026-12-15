@@ -1,0 +1,95 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  padding: 24rpx;
+  background: $color-bg-page;
+}
+
+.title,
+.status,
+.videoTitle,
+.metricLabel,
+.metricValue {
+  display: block;
+}
+
+.title {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-semibold;
+}
+
+.status {
+  margin-top: 12rpx;
+  color: $color-primary-dark;
+  font-size: $font-size-sm;
+}
+
+.mapBox,
+.videoCard {
+  margin-top: 20rpx;
+  border-radius: 28rpx;
+  overflow: hidden;
+  background: $color-bg-card;
+  box-shadow: $shadow-card;
+}
+
+.mapBox {
+  height: 360rpx;
+}
+
+.grid {
+  margin-top: 20rpx;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16rpx;
+}
+
+.metric {
+  padding: 24rpx;
+  border-radius: 24rpx;
+  background: $color-bg-card;
+  box-shadow: $shadow-card;
+}
+
+.metricLabel {
+  font-size: $font-size-xs;
+  color: $color-text-secondary;
+}
+
+.metricValue {
+  margin-top: 10rpx;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+}
+
+.videoCard {
+  padding: 24rpx;
+}
+
+.videoTitle {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+}
+
+.videoPlaceholder {
+  margin-top: 16rpx;
+  height: 220rpx;
+  border-radius: 20rpx;
+  background: linear-gradient(135deg, #dcecf0, #eef6f8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: $color-text-secondary;
+  font-size: $font-size-sm;
+}
+
+.button {
+  @include button-reset;
+  width: 100%;
+  height: $button-height-md;
+  margin-top: 24rpx;
+  border-radius: $radius-button;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  color: $color-text-white;
+}

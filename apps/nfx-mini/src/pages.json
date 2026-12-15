@@ -1,0 +1,270 @@
+{
+  "pages": [
+    {
+      "path": "pages/farm/home/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "叫个飞手 · 首页",
+        "enablePullDownRefresh": true,
+        "backgroundTextStyle": "dark"
+      }
+    },
+    {
+      "path": "pages/pilot/hall/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "抢单大厅",
+        "enablePullDownRefresh": true,
+        "backgroundTextStyle": "dark"
+      }
+    },
+    {
+      "path": "pages/organization/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "服务组织",
+        "enablePullDownRefresh": true,
+        "backgroundTextStyle": "dark"
+      }
+    },
+    {
+      "path": "pages/organization/detail",
+      "style": { "navigationBarTitleText": "组织详情" }
+    },
+    {
+      "path": "pages/select-role/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "选择身份",
+        "disableScroll": true
+      }
+    },
+    {
+      "path": "pages/guide/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "新手引导",
+        "disableScroll": true
+      }
+    },
+    {
+      "path": "pages/farm/orders/index",
+      "style": {
+        "navigationBarTitleText": "我的订单",
+        "enablePullDownRefresh": true,
+        "backgroundTextStyle": "dark"
+      }
+    },
+    {
+      "path": "pages/farm/publish/index",
+      "style": {
+        "navigationBarTitleText": "发布作业需求",
+        "backgroundTextStyle": "dark"
+      }
+    },
+    {
+      "path": "pages/farm/order-detail/index",
+      "style": { "navigationBarTitleText": "订单详情" }
+    },
+    {
+      "path": "pages/farm/quotes/index",
+      "style": {
+        "navigationBarTitleText": "报价对比",
+        "enablePullDownRefresh": true,
+        "backgroundTextStyle": "dark"
+      }
+    },
+    {
+      "path": "pages/farm/publish-detail/index",
+      "style": { "navigationBarTitleText": "发布详情" }
+    },
+    {
+      "path": "pages/farm/monitor/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "实时监管"
+      }
+    },
+    {
+      "path": "pages/farm/monitor-detail/index",
+      "style": { "navigationBarTitleText": "监管详情" }
+    },
+    {
+      "path": "pages/farm/pilots/index",
+      "style": {
+        "navigationBarTitleText": "全部飞手",
+        "enablePullDownRefresh": true,
+        "backgroundTextStyle": "dark"
+      }
+    },
+    {
+      "path": "pages/farm/pilot-detail/index",
+      "style": { "navigationBarTitleText": "飞手详情" }
+    },
+    {
+      "path": "pages/farm/nearby-map/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "附近飞手地图",
+        "disableScroll": true
+      }
+    },
+    {
+      "path": "pages/farm/farms/index",
+      "style": {
+        "navigationBarTitleText": "我的农场",
+        "enablePullDownRefresh": true,
+        "backgroundTextStyle": "dark"
+      }
+    },
+    {
+      "path": "pages/farm/farms/edit",
+      "style": { "navigationBarTitleText": "新增农场" }
+    },
+    {
+      "path": "pages/farm/lands/index",
+      "style": {
+        "navigationBarTitleText": "农场地块",
+        "enablePullDownRefresh": true,
+        "backgroundTextStyle": "dark"
+      }
+    },
+    {
+      "path": "pages/farm/lands/form",
+      "style": { "navigationBarTitleText": "新增地块" }
+    },
+    {
+      "path": "pages/farm/lands/edit",
+      "style": { "navigationBarTitleText": "新增地块" }
+    },
+    {
+      "path": "pages/farm/map-editor/index",
+      "style": {
+        "navigationBarTitleText": "地图选点与地块绘制",
+        "disableScroll": true
+      }
+    },
+    {
+      "path": "pages/farm/map-scene/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "作业地图"
+      }
+    },
+    {
+      "path": "pages/pilot/certify/index",
+      "style": {
+        "navigationBarTitleText": "飞手认证"
+      }
+    },
+    {
+      "path": "pages/pilot/prepare/index",
+      "style": { "navigationBarTitleText": "作业准备" }
+    },
+    {
+      "path": "pages/pilot/work/index",
+      "style": {
+        "navigationBarTitleText": "作业中",
+        "enablePullDownRefresh": true,
+        "backgroundTextStyle": "dark"
+      }
+    },
+    {
+      "path": "pages/pilot/report/index",
+      "style": {
+        "navigationBarTitleText": "我的报告",
+        "enablePullDownRefresh": true,
+        "backgroundTextStyle": "dark"
+      }
+    },
+    {
+      "path": "pages/pilot/report-detail/index",
+      "style": { "navigationBarTitleText": "作业报告" }
+    },
+    {
+      "path": "pages/pilot/survey/index",
+      "style": { "navigationBarTitleText": "勘查问卷" }
+    },
+    {
+      "path": "pages/public/acceptance/index",
+      "style": { "navigationBarTitleText": "作业验收" }
+    },
+    {
+      "path": "pages/public/survey/index",
+      "style": {
+        "navigationBarTitleText": "满意度问卷"
+      }
+    },
+    {
+      "path": "pages/profile/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "我的"
+      }
+    },
+    {
+      "path": "pages/profile/payment/index",
+      "style": { "navigationBarTitleText": "支付方式" }
+    },
+    {
+      "path": "pages/profile/invoice/index",
+      "style": { "navigationBarTitleText": "发票管理" }
+    },
+    {
+      "path": "pages/profile/coupon/index",
+      "style": { "navigationBarTitleText": "我的优惠券" }
+    },
+    {
+      "path": "pages/profile/privacy/index",
+      "style": { "navigationBarTitleText": "隐私与设置" }
+    },
+    {
+      "path": "pages/admin/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "管理员后台",
+        "enablePullDownRefresh": true,
+        "backgroundTextStyle": "dark"
+      }
+    },
+    {
+      "path": "pages/admin/todos/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "待办事项"
+      }
+    },
+    {
+      "path": "pages/admin/pilots/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "飞手管理",
+        "enablePullDownRefresh": true,
+        "backgroundTextStyle": "dark"
+      }
+    },
+    {
+      "path": "pages/admin/pilots/detail",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "飞手详情"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "叫个飞手",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#F5F7FA",
+    "backgroundTextStyle": "dark",
+    "enableShareAppMessage": true,
+    "enableShareTimeline": true
+  },
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^uni-(.*)": "@dcloudio/uni-ui/lib/uni-$1/uni-$1.vue",
+      "^nfx-(.*)": "@/components/Nfx$1.vue"
+    }
+  }
+}

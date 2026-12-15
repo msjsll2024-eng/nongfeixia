@@ -1,0 +1,17 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.NOT_FOUND = exports.FORBIDDEN = exports.MINI_UNAUTHORIZED = exports.UNAUTHORIZED = exports.BAD_PARAM = exports.fail = exports.ok = void 0;
+const ok = (data, msg = 'ok') => ({ code: 0, msg, data: data ?? null });
+exports.ok = ok;
+const fail = (code = 500, msg = 'server error', data = null) => ({ code, msg, data });
+exports.fail = fail;
+const BAD_PARAM = (msg = '参数错误') => (0, exports.fail)(40000, msg);
+exports.BAD_PARAM = BAD_PARAM;
+const UNAUTHORIZED = (msg = '未登录或登录已过期') => (0, exports.fail)(40100, msg);
+exports.UNAUTHORIZED = UNAUTHORIZED;
+const MINI_UNAUTHORIZED = (msg = '请先微信登录') => (0, exports.fail)(40101, msg);
+exports.MINI_UNAUTHORIZED = MINI_UNAUTHORIZED;
+const FORBIDDEN = (msg = '无权限') => (0, exports.fail)(40300, msg);
+exports.FORBIDDEN = FORBIDDEN;
+const NOT_FOUND = (msg = '资源不存在') => (0, exports.fail)(40400, msg);
+exports.NOT_FOUND = NOT_FOUND;

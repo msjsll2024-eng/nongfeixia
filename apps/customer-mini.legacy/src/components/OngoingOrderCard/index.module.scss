@@ -1,0 +1,114 @@
+@use '@/styles/variables.scss' as *;
+
+.card,
+.emptyCard {
+  width: 100%;
+  border-radius: 26rpx;
+  background: $color-bg-card;
+  box-shadow: 0 10rpx 26rpx rgba(17, 24, 39, 0.08);
+  padding: 24rpx 24rpx 22rpx;
+}
+
+.card {
+  display: block;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+}
+
+.title {
+  flex: 1;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  @include text-ellipsis;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8rpx;
+  padding: 8rpx 18rpx;
+  border-radius: $radius-round;
+  background: $color-tag-platform;
+  color: $color-primary-dark;
+  font-size: $font-size-xs;
+}
+
+.statusHot {
+  @extend .status;
+  background: rgba(239, 68, 68, 0.12);
+  color: #dc2626;
+}
+
+.statusIcon {
+  width: 28rpx;
+  height: 28rpx;
+  border-radius: 999rpx;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #ef4444;
+  color: #ffffff;
+  font-size: 20rpx;
+  line-height: 1;
+}
+
+.meta,
+.emptyDesc {
+  display: block;
+  margin-top: 12rpx;
+  font-size: $font-size-xs;
+  color: $color-text-secondary;
+}
+
+.metaRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14rpx;
+  margin-top: 12rpx;
+}
+
+.metaTags {
+  display: flex;
+  align-items: center;
+  gap: 14rpx;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.priceTag,
+.quoteCount {
+  font-size: $font-size-xs;
+  padding: 8rpx 16rpx;
+  border-radius: 999rpx;
+}
+
+.priceTag {
+  background: rgba(25, 181, 107, 0.12);
+  color: $color-primary-dark;
+}
+
+.quoteCount {
+  background: rgba(239, 68, 68, 0.08);
+  color: #dc2626;
+}
+
+.cancelBtn {
+  font-size: $font-size-sm;
+  color: #ef4444;
+  font-weight: $font-weight-semibold;
+  padding: 6rpx 0 6rpx 16rpx;
+  flex-shrink: 0;
+}
+
+.emptyTitle {
+  display: block;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}

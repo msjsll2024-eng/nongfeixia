@@ -1,0 +1,333 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  padding: 24rpx 24rpx calc(36rpx + env(safe-area-inset-bottom));
+  background: $color-bg-page;
+}
+
+.header {
+  padding: 8rpx 4rpx 0;
+}
+
+.title {
+  display: block;
+  font-size: 44rpx;
+  line-height: 1.2;
+  font-weight: $font-weight-bold;
+  color: #111827;
+}
+
+.subtitle {
+  display: block;
+  margin-top: 10rpx;
+  font-size: 24rpx;
+  line-height: 1.5;
+  color: #6b7280;
+}
+
+.summaryCard,
+.card,
+.emptyCard {
+  background: $color-bg-card;
+  border-radius: 32rpx;
+  box-shadow: $shadow-card;
+}
+
+.summaryCard {
+  margin-top: 20rpx;
+  padding: 28rpx 24rpx;
+  display: flex;
+  align-items: center;
+}
+
+.summaryItem {
+  flex: 1;
+}
+
+.summaryDivider {
+  width: 2rpx;
+  height: 56rpx;
+  background: #edf0f2;
+}
+
+.summaryValue,
+.summaryLabel {
+  display: block;
+  text-align: center;
+}
+
+.summaryValue {
+  font-size: 38rpx;
+  line-height: 1.2;
+  font-weight: $font-weight-bold;
+  color: #111827;
+}
+
+.summaryValueDanger {
+  color: #ef4444;
+}
+
+.summaryLabel {
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: #6b7280;
+}
+
+.tabsWrap {
+  margin-top: 20rpx;
+  white-space: nowrap;
+}
+
+.tabsInner {
+  display: inline-flex;
+  gap: 16rpx;
+  padding-right: 24rpx;
+}
+
+.tabItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 10rpx;
+  height: 64rpx;
+  padding: 0 22rpx;
+  border-radius: 999rpx;
+  background: #ffffff;
+  border: 2rpx solid #edf0f2;
+}
+
+.tabItemActive {
+  background: rgba(25, 181, 107, 0.1);
+  border-color: rgba(25, 181, 107, 0.18);
+}
+
+.tabText,
+.tabCount {
+  font-size: 24rpx;
+  color: #6b7280;
+}
+
+.tabText {
+  font-weight: $font-weight-medium;
+}
+
+.tabTextActive {
+  color: #19b56b;
+  font-weight: $font-weight-semibold;
+}
+
+.tabCount {
+  min-width: 34rpx;
+  height: 34rpx;
+  padding: 0 8rpx;
+  border-radius: 999rpx;
+  background: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.tabCountActive {
+  background: #19b56b;
+  color: #ffffff;
+}
+
+.list {
+  margin-top: 20rpx;
+}
+
+.card {
+  margin-top: 18rpx;
+  padding: 24rpx;
+}
+
+.card:first-child {
+  margin-top: 0;
+}
+
+.cardTop,
+.amountRow,
+.cardBottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20rpx;
+}
+
+.statusBadge {
+  height: 48rpx;
+  padding: 0 18rpx;
+  border-radius: 999rpx;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.statusBadgeDefault {
+  background: #f3f4f6;
+}
+
+.statusBadgeDanger {
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.statusBadgeWarning {
+  background: rgba(245, 158, 11, 0.14);
+}
+
+.statusBadgeBrand {
+  background: rgba(25, 181, 107, 0.1);
+}
+
+.statusBadgeSuccess {
+  background: rgba(16, 185, 129, 0.1);
+}
+
+.statusBadgeNeutral {
+  background: rgba(107, 114, 128, 0.1);
+}
+
+.statusText {
+  font-size: 24rpx;
+  font-weight: $font-weight-semibold;
+}
+
+.statusTextDefault {
+  color: #4b5563;
+}
+
+.statusTextDanger {
+  color: #ef4444;
+}
+
+.statusTextWarning {
+  color: #d97706;
+}
+
+.statusTextBrand,
+.statusTextSuccess {
+  color: #19b56b;
+}
+
+.statusTextNeutral {
+  color: #6b7280;
+}
+
+.updatedAt {
+  flex-shrink: 0;
+  font-size: 22rpx;
+  color: #9ca3af;
+}
+
+.cardTitle,
+.amountLabel,
+.amountValue,
+.hint,
+.emptyTitle,
+.emptyDesc {
+  display: block;
+}
+
+.cardTitle {
+  margin-top: 18rpx;
+  font-size: 30rpx;
+  line-height: 1.35;
+  font-weight: $font-weight-semibold;
+  color: #111827;
+}
+
+.metaRow {
+  margin-top: 16rpx;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12rpx;
+}
+
+.metaTag {
+  padding: 10rpx 16rpx;
+  border-radius: 20rpx;
+  background: #f8fafc;
+  font-size: 22rpx;
+  color: #4b5563;
+  line-height: 1;
+}
+
+.amountRow {
+  margin-top: 20rpx;
+  padding: 20rpx 0;
+  border-top: 2rpx solid #edf0f2;
+  border-bottom: 2rpx solid #edf0f2;
+}
+
+.amountLabel {
+  font-size: 22rpx;
+  color: #9ca3af;
+}
+
+.amountValue {
+  margin-top: 8rpx;
+  font-size: 34rpx;
+  line-height: 1.2;
+  color: #111827;
+  font-weight: $font-weight-bold;
+}
+
+.amountValueAccent {
+  color: #19b56b;
+}
+
+.quotePill {
+  flex-shrink: 0;
+  height: 48rpx;
+  padding: 0 18rpx;
+  border-radius: 999rpx;
+  background: rgba(239, 68, 68, 0.1);
+  display: flex;
+  align-items: center;
+}
+
+.quotePillText {
+  font-size: 22rpx;
+  color: #ef4444;
+  font-weight: $font-weight-semibold;
+}
+
+.cardBottom {
+  margin-top: 16rpx;
+  align-items: flex-start;
+}
+
+.hint {
+  flex: 1;
+  font-size: 24rpx;
+  line-height: 1.55;
+  color: #6b7280;
+}
+
+.arrow {
+  flex-shrink: 0;
+  font-size: 24rpx;
+  color: #19b56b;
+  font-weight: $font-weight-semibold;
+}
+
+.emptyCard {
+  margin-top: 18rpx;
+  padding: 40rpx 32rpx;
+  text-align: center;
+}
+
+.emptyTitle {
+  font-size: 30rpx;
+  color: #111827;
+  font-weight: $font-weight-semibold;
+}
+
+.emptyDesc {
+  margin-top: 12rpx;
+  font-size: 24rpx;
+  line-height: 1.6;
+  color: #6b7280;
+}

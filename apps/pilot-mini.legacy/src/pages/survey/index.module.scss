@@ -1,0 +1,55 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  padding: 24rpx;
+  background: $color-bg-page;
+}
+
+.title,
+.label {
+  display: block;
+}
+
+.title {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-semibold;
+}
+
+.card {
+  margin-top: 20rpx;
+  padding: 28rpx;
+  border-radius: 28rpx;
+  background: $color-bg-card;
+  box-shadow: $shadow-card;
+}
+
+.label {
+  margin-top: 16rpx;
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  margin-top: 12rpx;
+  border-radius: 20rpx;
+  background: $color-bg-hover;
+  padding: 20rpx 24rpx;
+  color: $color-text-primary;
+}
+
+.textarea {
+  min-height: 180rpx;
+}
+
+.button {
+  @include button-reset;
+  width: 100%;
+  height: $button-height-md;
+  margin-top: 24rpx;
+  border-radius: $radius-button;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  color: $color-text-white;
+}

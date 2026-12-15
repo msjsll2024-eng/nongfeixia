@@ -1,0 +1,19 @@
+{
+  "name": "nongfeixia-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "农飞侠服务端骨架",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "fastify": "^4.28.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.5.0",
+    "tsx": "^4.19.1",
+    "typescript": "^5.5.4"
+  }
+}

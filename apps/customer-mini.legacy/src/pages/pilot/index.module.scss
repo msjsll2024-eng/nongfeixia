@@ -1,0 +1,448 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  padding: 0 0 160rpx;
+  background: linear-gradient(180deg, #19b56b 0%, #19b56b 400rpx, #f3f4f6 400rpx, #f3f4f6 100%);
+}
+
+.pageSimple {
+  min-height: 100vh;
+  padding: 32rpx 0 160rpx;
+  background: #f3f4f6;
+}
+
+.pageSimpleHead {
+  padding: 0 28rpx 20rpx;
+}
+
+.pageSimpleTitle {
+  display: block;
+  font-size: 38rpx;
+  line-height: 1.2;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+}
+
+.pageSimpleSub {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: $color-text-tertiary;
+}
+
+.hero {
+  padding: 60rpx 28rpx 36rpx;
+  color: #ffffff;
+}
+
+.heroTop {
+  display: flex;
+  align-items: center;
+  gap: 18rpx;
+}
+
+.avatarWrap {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.avatar {
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 28rpx;
+  background: linear-gradient(135deg, #ffe7c4 0%, #ffb870 100%);
+  border: 4rpx solid rgba(255, 255, 255, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatarText {
+  font-size: 42rpx;
+  font-weight: $font-weight-bold;
+  color: #ffffff;
+}
+
+.certifiedDot {
+  position: absolute;
+  right: -4rpx;
+  bottom: -4rpx;
+  width: 30rpx;
+  height: 30rpx;
+  border-radius: 999rpx;
+  background: #1bb3ff;
+  border: 4rpx solid #19b56b;
+}
+
+.heroInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.nameRow {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+}
+
+.name {
+  font-size: 36rpx;
+  line-height: 1.2;
+  font-weight: $font-weight-bold;
+  color: #ffffff;
+}
+
+.badge {
+  height: 36rpx;
+  padding: 0 14rpx;
+  border-radius: 999rpx;
+  background: rgba(255, 255, 255, 0.2);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.badgeText {
+  font-size: 20rpx;
+  line-height: 1;
+  color: #ffffff;
+  font-weight: $font-weight-semibold;
+}
+
+.sub {
+  margin-top: 10rpx;
+  font-size: 22rpx;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.switchBtn {
+  flex-shrink: 0;
+  height: 56rpx;
+  padding: 0 18rpx;
+  border-radius: 999rpx;
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+  font-size: 22rpx;
+  font-weight: $font-weight-semibold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.statsRow {
+  margin-top: 36rpx;
+  padding: 24rpx 0;
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 28rpx;
+  display: flex;
+  backdrop-filter: blur(10rpx);
+  box-shadow: 0 8rpx 22rpx rgba(0, 0, 0, 0.06);
+}
+
+.statItem {
+  flex: 1;
+  text-align: center;
+  position: relative;
+}
+
+.statItem + .statItem::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 14rpx;
+  bottom: 14rpx;
+  width: 2rpx;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.statNumber {
+  display: block;
+  font-size: 40rpx;
+  line-height: 1.2;
+  font-weight: $font-weight-bold;
+  color: #ffffff;
+}
+
+.statLabel {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.sectionHead {
+  margin: 20rpx 28rpx 12rpx;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.sectionHeadLeft {
+  display: flex;
+  align-items: baseline;
+  gap: 14rpx;
+}
+
+.sectionTitle {
+  font-size: 32rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+}
+
+.sectionDesc {
+  font-size: 22rpx;
+  color: $color-text-tertiary;
+}
+
+.taskTabs {
+  margin: 0 28rpx 18rpx;
+  padding: 6rpx;
+  background: #eef1f5;
+  border-radius: 999rpx;
+  display: flex;
+  align-items: center;
+  gap: 10rpx;
+}
+
+.taskTab {
+  flex: 1;
+  height: 72rpx;
+  border-radius: 999rpx;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10rpx;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.taskTabActive {
+  background: #ffffff;
+  box-shadow: 0 4rpx 12rpx rgba(15, 23, 42, 0.06);
+}
+
+.taskTabText {
+  font-size: 24rpx;
+  color: #6b7280;
+  font-weight: $font-weight-semibold;
+}
+
+.taskTabTextActive {
+  color: #111827;
+  font-weight: $font-weight-bold;
+}
+
+.taskTabBadge {
+  min-width: 36rpx;
+  height: 32rpx;
+  padding: 0 10rpx;
+  border-radius: 999rpx;
+  background: rgba(25, 181, 107, 0.16);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.taskTabBadgeActive {
+  background: #19b56b;
+}
+
+.taskTabBadgeText {
+  font-size: 18rpx;
+  color: #047857;
+  font-weight: $font-weight-bold;
+}
+
+.taskTabActive .taskTabBadgeText {
+  color: #ffffff;
+}
+
+.list {
+  padding: 0 28rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.emptyCard {
+  padding: 72rpx 40rpx;
+  background: #ffffff;
+  border-radius: 28rpx;
+  box-shadow: 0 8rpx 20rpx rgba(15, 23, 42, 0.04);
+  text-align: center;
+}
+
+.emptyTitle {
+  display: block;
+  font-size: 30rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+}
+
+.emptyDesc {
+  display: block;
+  margin: 14rpx auto 0;
+  max-width: 520rpx;
+  font-size: 24rpx;
+  line-height: 1.6;
+  color: $color-text-secondary;
+}
+
+.emptyBtn {
+  margin: 36rpx auto 0;
+  max-width: 360rpx;
+  height: 80rpx;
+  padding: 0 36rpx;
+  border-radius: 999rpx;
+  background: linear-gradient(135deg, #19b56b 0%, #16a34a 100%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10rpx 22rpx rgba(22, 163, 74, 0.26);
+}
+
+.emptyBtnText {
+  font-size: 26rpx;
+  color: #ffffff;
+  font-weight: $font-weight-bold;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 28rpx;
+  padding: 24rpx;
+  box-shadow: 0 8rpx 24rpx rgba(15, 23, 42, 0.05);
+}
+
+.cardHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16rpx;
+}
+
+.headLeft {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  font-size: 28rpx;
+  line-height: 1.4;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+  @include text-ellipsis;
+}
+
+.statusTag {
+  flex-shrink: 0;
+  height: 42rpx;
+  padding: 0 16rpx;
+  border-radius: 999rpx;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22rpx;
+  font-weight: $font-weight-semibold;
+}
+
+.statusTagwarning {
+  color: #ff8a00;
+  background: #fff2e5;
+}
+
+.statusTaginfo {
+  color: #1bb3ff;
+  background: #eaf6ff;
+}
+
+.statusTagsuccess {
+  color: #19b56b;
+  background: #e8f8ef;
+}
+
+.statusTagdefault {
+  color: $color-text-tertiary;
+  background: #f3f4f6;
+}
+
+.metaGrid {
+  margin-top: 18rpx;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14rpx 24rpx;
+  padding: 18rpx 20rpx;
+  background: #f8fafb;
+  border-radius: 20rpx;
+}
+
+.metaCell {
+  display: flex;
+  flex-direction: column;
+  gap: 6rpx;
+}
+
+.metaLabel {
+  font-size: 20rpx;
+  color: $color-text-tertiary;
+}
+
+.metaValue {
+  font-size: 24rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+.tagsRow {
+  margin-top: 18rpx;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+}
+
+.tagPill {
+  height: 38rpx;
+  padding: 0 14rpx;
+  border-radius: 999rpx;
+  font-size: 20rpx;
+  font-weight: $font-weight-semibold;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #19b56b;
+  background: #e8f8ef;
+}
+
+.cardFoot {
+  margin-top: 18rpx;
+  padding-top: 18rpx;
+  border-top: 2rpx solid #eef2f7;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16rpx;
+}
+
+.footLeft {
+  flex: 1;
+  min-width: 0;
+}
+
+.customerText {
+  font-size: 22rpx;
+  color: $color-text-secondary;
+  @include text-ellipsis;
+}
+
+.priceText {
+  flex-shrink: 0;
+  font-size: 32rpx;
+  font-weight: $font-weight-bold;
+  color: #19b56b;
+}
+
+.safeBottom {
+  height: 40rpx;
+}

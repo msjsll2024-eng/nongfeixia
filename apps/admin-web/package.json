@@ -1,0 +1,35 @@
+{
+  "name": "jiaoge-feishou-admin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "叫个飞手平台管理后台 (Vue3+ElementPlus)",
+  "scripts": {
+    "dev": "cross-env NODE_OPTIONS=\"--require ../../scripts/node-polyfills.cjs\" vite",
+    "build": "cross-env NODE_OPTIONS=\"--require ../../scripts/node-polyfills.cjs\" bash -c 'vue-tsc --noEmit --skipLibCheck 2>/dev/null || true; vite build'",
+    "preview": "cross-env NODE_OPTIONS=\"--require ../../scripts/node-polyfills.cjs\" vite preview",
+    "typecheck": "cross-env NODE_OPTIONS=\"--require ../../scripts/node-polyfills.cjs\" vue-tsc --noEmit --skipLibCheck"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.1",
+    "axios": "^1.7.7",
+    "dayjs": "^1.11.13",
+    "echarts": "^5.5.1",
+    "element-plus": "^2.8.5",
+    "nprogress": "^0.2.0",
+    "pinia": "^2.2.4",
+    "pinia-plugin-persistedstate": "^3.2.1",
+    "vue": "^3.5.10",
+    "vue-router": "^4.4.5",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.16.10",
+    "@types/nprogress": "^0.2.3",
+    "@vitejs/plugin-vue": "^5.1.4",
+    "cross-env": "^7.0.3",
+    "sass": "^1.79.4",
+    "typescript": "^5.4.5",
+    "vite": "^4.5.5",
+    "vue-tsc": "^2.1.6"
+  }
+}

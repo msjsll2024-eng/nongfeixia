@@ -1,0 +1,28 @@
+[Unit]
+Description=Non-Fei-Xia API Server (Express+MySQL+Redis)
+After=network.target mysqld.service redis.service
+Wants=mysqld.service redis.service
+
+[Service]
+Type=simple
+User=www
+Group=www
+WorkingDirectory=/srv/nongfeixia/server
+Environment=NODE_ENV=production
+Environment=PORT=3001
+Environment=HOST=127.0.0.1
+# 启动 3 选 1，优先级从高到低：
+#   1) npm start（最稳：-r 双 register + dotenv）
+#   2) node -r tsconfig-paths/register -r dotenv/config dist/index.js
+#   3) node dist/index.js （module-alias + tsc-alias 双兜底）
+ExecStart=/bin/bash -lc 'cd /srv/nongfeixia/server && exec /usr/bin/npm start'
+Restart=always
+RestartSec=2
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=nongfeixia-server
+MemoryMax=1G
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,346 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  padding: 0 0 220rpx;
+  background: #f3f4f6;
+}
+
+.header {
+  padding: 56rpx 28rpx 0;
+  background: linear-gradient(135deg, #19b56b 0%, #4cc786 100%);
+  color: #ffffff;
+}
+
+.headTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56rpx;
+}
+
+.backBtn {
+  width: 100rpx;
+  font-size: 26rpx;
+  color: #ffffff;
+  font-weight: $font-weight-semibold;
+}
+
+.headTitle {
+  font-size: 34rpx;
+  line-height: 1;
+  font-weight: $font-weight-bold;
+  color: #ffffff;
+}
+
+.headCard {
+  margin-top: 28rpx;
+  padding: 26rpx 24rpx;
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 28rpx;
+  backdrop-filter: blur(10rpx);
+}
+
+.headRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16rpx;
+}
+
+.serviceChip {
+  height: 44rpx;
+  padding: 0 18rpx;
+  border-radius: 999rpx;
+  background: rgba(255, 255, 255, 0.2);
+  font-size: 22rpx;
+  color: #ffffff;
+  font-weight: $font-weight-semibold;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.headDistance {
+  font-size: 22rpx;
+  color: rgba(255, 255, 255, 0.92);
+  font-weight: $font-weight-semibold;
+}
+
+.headLocation {
+  display: block;
+  margin-top: 18rpx;
+  font-size: 36rpx;
+  line-height: 1.28;
+  color: #ffffff;
+  font-weight: $font-weight-bold;
+}
+
+.headMetaRow {
+  margin-top: 22rpx;
+  display: flex;
+  align-items: center;
+  gap: 10rpx;
+}
+
+.headMetaCell {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 20rpx;
+  padding: 16rpx 18rpx;
+  min-width: 0;
+}
+
+.headMetaLabel {
+  display: block;
+  font-size: 20rpx;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.headMetaValue {
+  display: block;
+  margin-top: 6rpx;
+  font-size: 24rpx;
+  color: #ffffff;
+  font-weight: $font-weight-bold;
+}
+
+.priceBold {
+  color: #ffd98a;
+}
+
+.quoteHintRed {
+  margin-top: 18rpx;
+  display: inline-flex;
+  align-items: center;
+  height: 42rpx;
+  padding: 0 16rpx;
+  border-radius: 999rpx;
+  background: #fef2f2;
+  color: #dc2626;
+  font-size: 20rpx;
+  font-weight: $font-weight-bold;
+}
+
+.body {
+  padding: 24rpx 28rpx 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.card {
+  padding: 24rpx;
+  background: #ffffff;
+  border-radius: 28rpx;
+  box-shadow: 0 8rpx 20rpx rgba(15, 23, 42, 0.04);
+}
+
+.cardTitleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16rpx;
+  padding-bottom: 16rpx;
+  border-bottom: 2rpx solid #f1f5f9;
+  margin-bottom: 6rpx;
+}
+
+.cardTitle {
+  font-size: 28rpx;
+  color: $color-text-primary;
+  font-weight: $font-weight-bold;
+}
+
+.cardSub {
+  font-size: 20rpx;
+  color: #9ca3af;
+}
+
+.row {
+  min-height: 86rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16rpx;
+  border-top: 2rpx solid #f1f5f9;
+
+  &:first-of-type {
+    border-top: none;
+  }
+}
+
+.rowLabel {
+  font-size: 24rpx;
+  color: #9ca3af;
+  font-weight: $font-weight-semibold;
+  flex-shrink: 0;
+}
+
+.rowValue {
+  flex: 1;
+  text-align: right;
+  font-size: 25rpx;
+  color: $color-text-primary;
+  font-weight: $font-weight-semibold;
+}
+
+.requireBlock {
+  padding: 18rpx 0;
+  border-top: 2rpx solid #f1f5f9;
+
+  &:first-of-type {
+    border-top: none;
+  }
+}
+
+.requireLabel {
+  display: block;
+  font-size: 22rpx;
+  color: #9ca3af;
+  font-weight: $font-weight-semibold;
+}
+
+.requireValue {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 26rpx;
+  line-height: 1.6;
+  color: $color-text-primary;
+  font-weight: $font-weight-semibold;
+}
+
+.tagsRow {
+  margin-top: 18rpx;
+  padding-top: 18rpx;
+  border-top: 2rpx solid #f1f5f9;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+}
+
+.tagPill {
+  height: 40rpx;
+  padding: 0 16rpx;
+  border-radius: 999rpx;
+  background: #ecfdf5;
+  color: #047857;
+  font-size: 20rpx;
+  font-weight: $font-weight-semibold;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.platformText {
+  display: block;
+  padding: 8rpx 0;
+  font-size: 23rpx;
+  line-height: 1.75;
+  color: $color-text-secondary;
+  white-space: pre-wrap;
+}
+
+.bottomBar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 20rpx 28rpx 40rpx;
+  background: #ffffff;
+  box-shadow: 0 -8rpx 24rpx rgba(15, 23, 42, 0.06);
+  z-index: 20;
+}
+
+.quoteBlock {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20rpx;
+}
+
+.quoteBlockCol {
+  flex: 1;
+  min-width: 0;
+}
+
+.bottomLabel {
+  display: block;
+  font-size: 22rpx;
+  color: #9ca3af;
+  font-weight: $font-weight-semibold;
+}
+
+.priceBig {
+  display: block;
+  margin-top: 6rpx;
+  font-size: 44rpx;
+  line-height: 1.1;
+  color: #16a34a;
+  font-weight: $font-weight-bold;
+}
+
+.quoteInputRow {
+  margin-top: 12rpx;
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+}
+
+.quoteInputWrap {
+  flex: 1;
+  height: 76rpx;
+  padding: 0 20rpx;
+  background: #f6f7f9;
+  border-radius: 20rpx;
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+}
+
+.quoteUnit {
+  font-size: 28rpx;
+  color: #111827;
+  font-weight: $font-weight-bold;
+}
+
+.quoteUnit2 {
+  flex-shrink: 0;
+  font-size: 24rpx;
+  color: #6b7280;
+  font-weight: $font-weight-semibold;
+}
+
+.quoteInput {
+  flex: 1;
+  height: 76rpx;
+  font-size: 28rpx;
+  color: #111827;
+  font-weight: $font-weight-semibold;
+}
+
+.perMuHint {
+  flex-shrink: 0;
+  font-size: 24rpx;
+  color: #16a34a;
+  font-weight: $font-weight-bold;
+}
+
+.primaryBtn {
+  flex-shrink: 0;
+  min-width: 220rpx;
+  height: 88rpx;
+  padding: 0 36rpx;
+  border-radius: 999rpx;
+  background: linear-gradient(135deg, #19b56b 0%, #16a34a 100%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10rpx 24rpx rgba(22, 163, 74, 0.28);
+}
+
+.primaryBtnText {
+  font-size: 28rpx;
+  color: #ffffff;
+  font-weight: $font-weight-bold;
+}
